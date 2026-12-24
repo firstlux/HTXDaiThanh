@@ -22,6 +22,9 @@ body{margin:0;font:400 1.0625rem/1.7 var(--body);color:var(--navy);background:#f
 img{display:block;max-width:100%;height:auto}
 h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}
 ul,ol{list-style:none}
+p,li,dd{text-wrap:pretty}
+::selection{background:var(--orange);color:var(--navy)}
+.plate dd,.phone,.community strong{font-variant-numeric:tabular-nums}
 a{color:var(--blue);text-underline-offset:.2em}
 :focus-visible{outline:3px solid var(--orange);outline-offset:3px}
 .wrap{width:min(100% - 2.5rem,76rem);margin-inline:auto}
@@ -49,7 +52,7 @@ nav a:hover{color:var(--blue);text-decoration:underline;text-decoration-thicknes
 
 /* Cảng đêm */
 .hero{position:relative;overflow:hidden;display:grid;align-items:center;color:#fff;min-height:min(54rem,calc(100svh - 4.5rem));
-  background:linear-gradient(0deg,#07063a 0 3.5rem,transparent 15rem),linear-gradient(100deg,rgba(14,6,190,.9) 10%,rgba(18,8,232,.5) 48%,rgba(9,7,90,.1)),url(../images/cang-dem.webp) 50% 35%/cover}
+  background:linear-gradient(0deg,rgba(7,6,58,.88) 0 3.5rem,transparent 14rem),linear-gradient(100deg,rgba(13,6,160,.8) 8%,rgba(16,8,190,.4) 50%,rgba(9,7,90,0)),url(../images/cang-dem.webp) 50% 35%/cover}
 .hero-in{position:relative;z-index:2;padding-block:3rem 6rem}
 h1{font:900 clamp(4rem,10.4vw,9.8rem)/1.1 var(--display);letter-spacing:-.01em}
 h1 span{display:block}
@@ -97,7 +100,7 @@ h1 span{display:block}
 
 /* Quy trình */
 .process{color:#fff;padding-block:var(--gap);
-  background:linear-gradient(rgba(8,4,120,.45),transparent 30% 70%,rgba(8,4,120,.55)),repeating-linear-gradient(90deg,var(--blue) 0 34px,#0e07cc 34px 40px,var(--blue-deep) 40px 58px,#2c23ff 58px 63px,var(--blue) 63px 68px)}
+  background:linear-gradient(rgba(8,4,120,.45),transparent 30% 70%,rgba(8,4,120,.55)),repeating-linear-gradient(90deg,#1007d6 0 38px,#0e06c6 42px 58px,#160ee6 62px,#1007d6 68px)}
 .steps{display:grid;grid-template-columns:repeat(6,1fr);margin-top:3rem;counter-reset:s}
 .steps li{position:relative;padding:4.5rem 1.25rem 0 0;counter-increment:s}
 .steps li::before{content:counter(s);position:absolute;z-index:1;top:0;left:0;display:grid;place-items:center;width:3.25rem;height:3.25rem;background:#fff;color:var(--blue);font:800 1.8rem/1 var(--display)}
@@ -143,7 +146,7 @@ i.box:nth-of-type(3n){--c:#1208e8}
 .ttt dd{margin-top:.5rem;font-size:1rem}
 
 .community{display:grid;grid-template-columns:5fr 7fr;gap:1.5rem clamp(2rem,5vw,5rem);padding-block:var(--gap)}
-.community-text p{max-width:40rem;font-size:1.15rem}
+.community-text p{max-width:42rem;font-size:clamp(1.15rem,1.7vw,1.4rem);line-height:1.6}
 .community-text p+p{margin-top:1rem}
 
 /* Đối tác */
@@ -182,7 +185,7 @@ footer{padding-block:1.75rem}
 }
 @media (max-width:48rem){
   .top-call{display:none}
-  .hero{align-items:start}
+  .hero{align-items:start;background:linear-gradient(rgba(13,6,140,.82) 45%,rgba(9,7,90,.25) 75%,rgba(7,6,58,.9)),url(../images/cang-dem.webp) 50% 35%/cover}
   .hero-in{padding-block:2.5rem calc(68vw + 2rem)}
   h1{font-size:clamp(3.6rem,21.5vw,9rem)}
   .hero-sub{max-width:30rem;font-size:1.1rem}
